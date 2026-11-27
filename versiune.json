@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "android": {
+    "minimumBuild": 1
+  },
+  "ios": {
+    "minimumBuild": 1
+  }
+}
